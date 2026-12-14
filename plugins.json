@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T02:08:38Z",
+  "updatedAt": "2026-12-14T07:25:58Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -1178,11 +1178,35 @@
       "author": "kindness314",
       "trust": "verified",
       "repository": "kindness314/HYS_kindness",
-      "homepage": "https://github.com/kindness314/HYS_kindness",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/ecard",
       "categories": [
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.0.7",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "hosts": [
+            "ehall.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.ecard/1.0.7.zip",
+          "sha256": "11837877a1de88d31efd163338e014192ecc3e8dc2c96d3066b4ee5976294bc2",
+          "size": 73634,
+          "publishedAt": "2026-12-14T07:25:52Z",
+          "changelog": "升级至 @orahako/sdk 0.5.1，强化跨账号与登出时的旧缓存隔离保护，修复刷新重试未捕获拒绝并完善卸载清理。"
+        },
         {
           "version": "1.0.6",
           "apiVersion": 1,
@@ -1289,11 +1313,36 @@
       "author": "kindness314",
       "trust": "verified",
       "repository": "kindness314/HYS_kindness",
-      "homepage": "https://github.com/kindness314/HYS_kindness",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/epay",
       "categories": [
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.0.6",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "hosts": [
+            "epay.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "i18n",
+            "storage",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.6.zip",
+          "sha256": "d2b575fb69c385c8133daf3784cf6bff5ccea54418df6200621397a70d6f6617",
+          "size": 41135,
+          "publishedAt": "2026-12-14T07:25:53Z",
+          "changelog": "升级至 @orahako/sdk 0.5.1，解除 window.Capacitor 硬依赖（解决 #2），优先接入 ctx.native.onForeground 并兼容 Canary 宿主异常回退，修复并发请求引用竞争与前台重查。"
+        },
         {
           "version": "1.0.5",
           "apiVersion": 1,
@@ -1594,11 +1643,37 @@
       "author": "kindness314",
       "trust": "verified",
       "repository": "kindness314/HYS_kindness",
-      "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-shell",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/campus-shell",
       "categories": [
         "shell"
       ],
       "versions": [
+        {
+          "version": "1.3.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets",
+            "settings"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "formFactors": [
+            "mobile"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-shell/1.3.0.zip",
+          "sha256": "bb064c75b9140d2ce3ed48f7e8d3bb8b30a1de503b336be5c7ec3b397e84c4ec",
+          "size": 2392715,
+          "publishedAt": "2026-12-14T07:25:55Z",
+          "changelog": "升级至 @orahako/sdk 0.5.1，补全图标与界面细节还原、支持无硬编码自动适配校园扩展服务，修复过期横幅遮挡顶栏、300 处语录坏字、共享插槽引用计数及学生信息过期保护。"
+        },
         {
           "version": "1.0.0",
           "apiVersion": 1,
@@ -1634,11 +1709,29 @@
       "author": "kindness314",
       "trust": "verified",
       "repository": "kindness314/HYS_kindness",
-      "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-sleep",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/campus-sleep",
       "categories": [
         "redshitone"
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "inject": [
+            "slots",
+            "router",
+            "navigation"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-sleep/1.0.1.zip",
+          "sha256": "2ce7ed17de0db4c64f1b152f8c115c94448dd3077423f1d0f38f76e7418dbf46",
+          "size": 17685,
+          "publishedAt": "2026-12-14T07:25:56Z",
+          "changelog": "升级至 @orahako/sdk 0.5.1 并完善延迟计时器与返回跳过稳定性。"
+        },
         {
           "version": "1.0.0",
           "apiVersion": 1,
@@ -2208,6 +2301,40 @@
           "size": 7875,
           "publishedAt": "2026-12-13T10:02:45Z",
           "changelog": "首个正式版：经典 4×4 2048 益智小游戏，支持触屏滑动与方向键/WASD 操作、最多 20 步撤回、最高分与对局进度自动存档、2048 达标后无尽模式及 Android 语义触觉反馈，原生适配亮/暗色主题。"
+        }
+      ]
+    },
+    {
+      "id": "kindness.friends-wine",
+      "name": "Q弹朋友的酒",
+      "summary": "自动适配各类主题与界面，让课表、盒子、顶栏与文字跟随《朋友的酒》DJ 或任意导入/下载的歌曲实时 Q 弹与可选旋转；声音与旋转默认关闭，可随时开启。",
+      "author": "kindness314",
+      "trust": "verified",
+      "repository": "kindness314/HYS_kindness",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/friends-wine",
+      "categories": [
+        "toybox"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "customHosts": true,
+          "inject": [
+            "slots",
+            "storage",
+            "settings",
+            "assets"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.friends-wine/1.0.0.zip",
+          "sha256": "43b7b41697890cbb64daf4365d32299ed439253582dd06d0179579f7bafc03ec",
+          "size": 2257631,
+          "publishedAt": "2026-12-14T07:25:58Z",
+          "changelog": "首个正式版：跨主题让课表、卡片盒子、顶栏与文字随节拍 Q 弹摇摆；声音与 3D 立体旋转默认关闭，支持自适应其他歌曲与本地/直链导入。"
         }
       ]
     }
