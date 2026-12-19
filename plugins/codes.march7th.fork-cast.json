@@ -35,11 +35,11 @@
         "*"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/2.1.0.zip",
-      "sha256": "66a3ea9eebe0fc9d05ac5f2c29a5784bbeffe20f498bea7ef338d001edd2692c",
-      "size": 1864196,
-      "publishedAt": "2026-12-19T08:47:20Z",
-      "changelog": "v2.1.0 大版本升级：抽取共享前端包统一 Web 与插件架构；修复长中文分享链接二维码容量溢出白屏并补充容错降级与 iOS Safari 兼容；重构纯纸餐券分享海报（去外框、修弱网 Logo 丢失、保留置信度与柔和投影）；内置马善政楷书常用字子集实现零延迟离线手写点单体验。",
-      "sourceRef": "406c1519dffe4ca6eb2cba3eee1673c8bad7e32b"
+      "sha256": "5718bba876a651c76b45d5d6a1aa4550691d71ccae95a4801438fea4236373df",
+      "size": 1864215,
+      "publishedAt": "2026-12-19T11:12:19Z",
+      "changelog": "v2.1.0 大版本升级：抽取共享前端包统一 Web 与插件架构；修复长中文分享链接二维码容量溢出白屏并禁止静默截断超长菜名；重构纯纸餐券分享海报（去外框、修弱网 Logo 丢失、保留置信度与柔和投影）；内置马善政楷书常用字子集实现零延迟离线手写点单体验。",
+      "sourceRef": "c3f6852a3e73971c54723789998c2a5117134a29"
     },
     {
       "version": "1.0.6",
