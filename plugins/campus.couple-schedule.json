@@ -21,17 +21,18 @@
         "ui",
         "router",
         "i18n",
-        "storage"
+        "storage",
+        "http"
       ],
       "platforms": [
         "*"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/campus.couple-schedule/1.0.0.zip",
-      "sha256": "7759b6c6261fca74f451e9d4a3515fbab602d59eeec7b76394f69319759254a0",
-      "size": 25324,
-      "publishedAt": "2026-12-23T04:57:10Z",
+      "sha256": "56355b3d3c2d6bc38fd166762865ab188f458a21e05c31451700b24f55c0d542",
+      "size": 25391,
+      "publishedAt": "2026-12-23T07:48:38Z",
       "changelog": "首个正式版：订阅 TA 的 Orahako 日历，实时查看上课/考试状态与进度，并在同一张时间轴上对照双人课表与考试倒计时。",
-      "sourceRef": "459296f38897fa66a7ab9f40d9e65d5858498a8b"
+      "sourceRef": "b5aeacd01a42eff3faf409a55d836080f383b572"
     }
   ]
 }
