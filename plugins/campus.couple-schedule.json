@@ -1,0 +1,37 @@
+{
+  "id": "campus.couple-schedule",
+  "name": "CP课表",
+  "summary": "订阅 TA 的 Orahako 日历，实时查看 TA 的上课/考试状态与进度，并在同一张时间轴上对照双人课表与考试倒计时。",
+  "author": "HaoxiangXia",
+  "homepage": "https://github.com/HaoxiangXia/orahako-couple-schedule",
+  "categories": [
+    "campus"
+  ],
+  "repository": "HaoxiangXia/orahako-couple-schedule",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "hosts": [
+        "orahako.welain.com"
+      ],
+      "inject": [
+        "ui",
+        "router",
+        "i18n",
+        "storage"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/campus.couple-schedule/1.0.0.zip",
+      "sha256": "7759b6c6261fca74f451e9d4a3515fbab602d59eeec7b76394f69319759254a0",
+      "size": 25324,
+      "publishedAt": "2026-12-23T04:57:10Z",
+      "changelog": "首个正式版：订阅 TA 的 Orahako 日历，实时查看上课/考试状态与进度，并在同一张时间轴上对照双人课表与考试倒计时。",
+      "sourceRef": "459296f38897fa66a7ab9f40d9e65d5858498a8b"
+    }
+  ]
+}
